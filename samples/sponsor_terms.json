@@ -1,0 +1,16 @@
+[
+  {
+    "id": "S1",
+    "award": "A8",
+    "folio": "NPO-A",
+    "percent_first": 60,
+    "percent_next": 40
+  },
+  {
+    "id": "S2",
+    "award": "A9",
+    "folio": "NPO-B",
+    "percent_first": 100,
+    "percent_next": 0
+  }
+]

@@ -1,0 +1,8 @@
+[
+  {
+    "id": "R1",
+    "segment": "Tower",
+    "event": "lift_closed",
+    "noticed_at": "2026-12-18T10:20:00+08:00"
+  }
+]

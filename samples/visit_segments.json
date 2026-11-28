@@ -1,0 +1,26 @@
+[
+  {
+    "id": "V1",
+    "visit": "Visit15",
+    "award": "A8",
+    "capacity": "W1",
+    "seq": 1,
+    "pass_ref": "PK1"
+  },
+  {
+    "id": "V2",
+    "visit": "Visit15",
+    "award": "A8",
+    "capacity": "W2",
+    "seq": 2,
+    "pass_ref": "PK2"
+  },
+  {
+    "id": "V3",
+    "visit": "Visit66",
+    "award": "A9",
+    "capacity": "W3",
+    "seq": 1,
+    "pass_ref": "PK6"
+  }
+]

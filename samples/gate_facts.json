@@ -1,0 +1,18 @@
+[
+  {
+    "id": "E1",
+    "pass_ref": "PK1",
+    "device": "N01",
+    "event": "entered",
+    "observed_at": "2026-12-18T09:27:00+08:00",
+    "received_at": "2026-12-18T09:27:00+08:00"
+  },
+  {
+    "id": "E2",
+    "pass_ref": "PK2",
+    "device": "N02",
+    "event": "seen",
+    "observed_at": "2026-12-18T10:24:00+08:00",
+    "received_at": "2026-12-18T11:25:00+08:00"
+  }
+]

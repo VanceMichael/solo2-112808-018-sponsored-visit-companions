@@ -1,0 +1,26 @@
+[
+  {
+    "id": "W1",
+    "segment": "Hall",
+    "public_seats": 14,
+    "support": "ramp",
+    "support_units": 3,
+    "starts_at": "2026-12-18T09:30:00+08:00"
+  },
+  {
+    "id": "W2",
+    "segment": "Tower",
+    "public_seats": 8,
+    "support": "ramp",
+    "support_units": 1,
+    "starts_at": "2026-12-18T10:30:00+08:00"
+  },
+  {
+    "id": "W3",
+    "segment": "Garden",
+    "public_seats": 12,
+    "support": "ramp",
+    "support_units": 2,
+    "starts_at": "2026-12-18T11:30:00+08:00"
+  }
+]

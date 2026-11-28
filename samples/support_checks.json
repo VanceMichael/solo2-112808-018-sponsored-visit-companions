@@ -1,0 +1,16 @@
+[
+  {
+    "id": "F1",
+    "visit_segment": "V1",
+    "provider": "VolunteerNorth",
+    "state": "delivered",
+    "fact_at": "2026-12-18T09:35:00+08:00"
+  },
+  {
+    "id": "F2",
+    "visit_segment": "V2",
+    "provider": "MainCrew",
+    "state": "unavailable",
+    "fact_at": "2026-12-18T10:21:00+08:00"
+  }
+]
