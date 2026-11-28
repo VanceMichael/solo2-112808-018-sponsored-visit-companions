@@ -27,3 +27,8 @@ awards 的 visit_limit 以受益人访问次数计，support 为场地可据以�
 - `route_notices` 包含 `id`、`segment`、`event`、`noticed_at`。
 - `sponsor_terms` 包含 `id`、`award`、`folio`、`percent_first`、`percent_next`。
 - `support_checks` 包含 `id`、`visit_segment`、`provider`、`state`、`fact_at`。
+
+`family_changes` 社工代录的后续预约请求，delegate 表示实际提出人，原凭证仍引用 visit_segments，不因家庭接受建议自动作废。
+
+guardians 的授权窗口以本地时间左闭右开。support_units 按每个需同类支持的家庭计，public_seats 按人计。
+- `family_changes` 包含 `id`、`visit`、`segment`、`target`、`delegate`、`requested_at`。

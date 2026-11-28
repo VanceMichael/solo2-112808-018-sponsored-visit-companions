@@ -100,6 +100,34 @@ const references = [
     "",
     "visit_segments",
     "id"
+  ],
+  [
+    "family_changes",
+    "visit",
+    "",
+    "visit_segments",
+    "visit"
+  ],
+  [
+    "family_changes",
+    "segment",
+    "",
+    "visit_segments",
+    "id"
+  ],
+  [
+    "family_changes",
+    "target",
+    "",
+    "capacity",
+    "id"
+  ],
+  [
+    "family_changes",
+    "delegate",
+    "",
+    "guardians",
+    "delegate"
   ]
 ];
 
@@ -117,6 +145,12 @@ test('来源中用于关联的记录编号可定位', () => {
   }
 });
 
-test('原始材料保留相关记录的关联或时点', () => {
+test('原始资料可按业务编号和时点交叉核对', () => {
   assert.ok(Date.parse(samples.gate_facts.find((row) => row.id === 'E2').received_at) > Date.parse(samples.route_notices.find((row) => row.id === 'R1').noticed_at));
+  const [oldDelegate, activeDelegate, alternate] = samples.family_changes;
+  assert.equal(oldDelegate.target, activeDelegate.target);
+  assert.notEqual(oldDelegate.delegate, activeDelegate.delegate);
+  assert.equal(samples.capacity.find(({ id }) => id === activeDelegate.target).support_units, 1);
+  assert.ok(samples.visit_segments.some(({ capacity, visit }) => capacity === activeDelegate.target && visit !== activeDelegate.visit));
+  assert.ok(alternate.requested_at > samples.gate_facts.find(({ event }) => event === 'erased').received_at);
 });
